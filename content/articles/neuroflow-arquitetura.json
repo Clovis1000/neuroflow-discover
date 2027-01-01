@@ -1,0 +1,17 @@
+{
+ "title": "NeuroFlow by Anvitec: uma arquitetura modular para inteligência financeira",
+ "subtitle": "A visão de desenvolvimento de uma plataforma de inteligência quantitativa e algorítmica",
+ "category": "neuroflow",
+ "author": "Redação Anvitec",
+ "date": "2027-01-01T04:48",
+ "updated": "2027-01-01T05:54",
+ "draft": false,
+ "featured": true,
+ "headline": false,
+ "image": "/img/neuroflow-arquitetura.webp",
+ "alt": "Ilustração abstrata de uma série de dados sobre grade azul",
+ "seo_title": "NeuroFlow by Anvitec: uma arquitetura modular para inteligência financeira",
+ "seo_description": "A visão de desenvolvimento de uma plataforma de inteligência quantitativa e algorítmica",
+ "refs": "- [Plataforma NeuroFlow](https://neuroflowbyanvitec.pythonanywhere.com/plataforma)",
+ "body": "O NeuroFlow by Anvitec é uma plataforma de inteligência quantitativa e algorítmica desenvolvida pela Anvitec Segurança Ltda.\n\n## Por que modularidade\nEm termos gerais, separar dados, modelos, controles de risco e apresentação permite testar e substituir partes com menos impacto sobre o restante.\n\n## Módulos apresentados na plataforma\nA demonstração exibe o NeuroFlow Core e, ao redor dele, Quant (análise quantitativa), Strategy Factory (estratégias e backtest), Validation Lab (validação estatística), Risk Intelligence (risco e autorização), Trading Center e Performance.\n\n## Estágio atual\nA versão exibida é a **DEMO v0.5, em modo de simulação com dados sintéticos**. A presença de um módulo na tela não significa que esteja concluído ou validado para operação real. Integrações institucionais são possibilidades a avaliar, não parcerias existentes.\n\n## Acompanhe\n[Conheça a plataforma](https://neuroflowbyanvitec.pythonanywhere.com/plataforma). Este conteúdo não é recomendação de investimento."
+}

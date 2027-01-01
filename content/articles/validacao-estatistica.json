@@ -1,0 +1,17 @@
+{
+ "title": "Por que estratégias algorítmicas precisam de validação estatística",
+ "subtitle": "Um bom resultado no passado pode nascer do acaso, sobretudo depois de muitas tentativas",
+ "category": "tecnologia-quantitativa",
+ "author": "Redação Anvitec",
+ "date": "2027-01-01T04:48",
+ "updated": "2027-01-01T04:48",
+ "draft": false,
+ "featured": true,
+ "headline": false,
+ "image": "/img/validacao-estatistica.webp",
+ "alt": "Ilustração abstrata de uma série de dados sobre grade azul",
+ "seo_title": "Por que estratégias algorítmicas precisam de validação estatística",
+ "seo_description": "Um bom resultado no passado pode nascer do acaso, sobretudo depois de muitas tentativas",
+ "refs": "- [White, H. A Reality Check for Data Snooping. Econometrica, 2000](https://doi.org/10.1111/1468-0262.00152)\n- [Bailey et al. The Probability of Backtest Overfitting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2326253)",
+ "body": "Um backtest aplica regras a dados históricos. É útil, mas não prova que a estratégia funcionará.\n\n## O problema das muitas tentativas\nQuem testa centenas de combinações tende a encontrar alguma que parece excelente apenas por sorte. Isso se chama sobreajuste, ou *data snooping* quando os mesmos dados são reutilizados na busca.\n\n## Como reduzir o risco\nSeparar dados de desenvolvimento e de teste, usar validação temporal, registrar todas as tentativas, incluir custos e impedir que informações futuras entrem nas decisões passadas. White propôs um teste para avaliar se o melhor modelo encontrado supera uma referência considerando a busca realizada. Bailey e coautores propuseram estimar a probabilidade de sobreajuste de um backtest.\n\n## O que a validação não faz\nNenhum teste garante resultado futuro. Ele apenas ajuda a separar evidência frágil de evidência um pouco mais resistente."
+}
