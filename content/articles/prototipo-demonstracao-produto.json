@@ -1,0 +1,15 @@
+{
+ "title": "Protótipo, demonstração e produto não são a mesma coisa",
+ "subtitle": "Como entender o estágio de uma tecnologia antes de confiar nela",
+ "category": "inovacao-tecnologica",
+ "author": "Redação Anvitec",
+ "date": "2027-01-08T09:00",
+ "updated": "2027-01-08T09:00",
+ "draft": false,
+ "featured": false,
+ "headline": false,
+ "image": "/img/prototipo-demonstracao-produto.webp",
+ "alt": "Ilustração abstrata de uma série de dados sobre grade azul",
+ "refs": "",
+ "body": "## Protótipo\nServe para testar uma ideia. Pode ter partes incompletas e mudar bastante. A pergunta é: isso pode funcionar?\n\n## Demonstração\nMostra como a solução se comporta em condições controladas, às vezes com dados sintéticos. A pergunta é: como funcionaria?\n\n## Produto\nÉ usado em condições reais, com suporte, segurança e responsabilidades definidas. A pergunta é: funciona de forma confiável para quem depende dele?\n\n## Por que a diferença importa\nExemplo hipotético: uma tela calcula indicadores em segundos com dados simulados. Com dados reais, podem surgir atrasos, falhas de preenchimento e situações não previstas.\n\n## Perguntas para fazer\nOs dados são reais ou simulados? O que já foi testado, e por quem? O que acontece quando há falha?\n\n## O caso do NeuroFlow\nO NeuroFlow é apresentado na versão DEMO v0.5, em simulação com dados sintéticos. Ela não representa operação real."
+}
