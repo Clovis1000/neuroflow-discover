@@ -4,7 +4,7 @@
  "category": "gestao-de-riscos",
  "author": "Redação Anvitec",
  "date": "2027-01-01T04:48",
- "updated": "2027-01-01T04:48",
+ "updated": "2027-01-01T06:38",
  "draft": false,
  "featured": true,
  "headline": false,
@@ -13,5 +13,5 @@
  "seo_title": "Gestão de risco e governança em sistemas automatizados",
  "seo_description": "Automatizar uma decisão não transfere a responsabilidade por ela",
  "refs": "- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)\n- [Comitê de Basileia, BCBS 239](https://www.bis.org/publ/bcbs239.htm)",
- "body": "Sistemas automatizados executam regras com rapidez. A mesma rapidez pode multiplicar um erro. Governança é o conjunto de papéis, limites e registros que mantém o sistema sob controle.\n\n## Controles essenciais\nLimites definidos antes da operação, validação independente, trilhas de auditoria, controle de versões, alertas e um mecanismo de interrupção. A qualidade dos dados de entrada precisa ser acompanhada continuamente.\n\n## Referências de mercado\nO AI Risk Management Framework do NIST organiza o trabalho em quatro funções: governar, mapear, medir e gerenciar. O padrão BCBS 239, do Comitê de Basileia, trata da agregação e do reporte de dados de risco em bancos.\n\n## Revisão contínua\nUm modelo aprovado não está aprovado para sempre. Mudanças de mercado, de dados ou de código pedem nova avaliação."
+ "body": "Sistemas automatizados executam regras com rapidez. A mesma rapidez pode multiplicar um erro. Governança é o conjunto de papéis, limites e registros que mantém o sistema sob controle.\n\n## Controles essenciais\nLimites definidos antes da operação, validação independente, trilhas de auditoria, controle de versões, alertas e um mecanismo de interrupção. A qualidade dos dados de entrada precisa ser acompanhada continuamente. Quem desenvolve um modelo não deve ser o único a aprová-lo.\n\n## Referências de mercado\nO AI Risk Management Framework do NIST organiza o trabalho em quatro funções: governar, mapear, medir e gerenciar. O padrão BCBS 239, do Comitê de Basileia, trata da agregação e do reporte de dados de risco em bancos.\n\n## Revisão contínua\nUm modelo aprovado não está aprovado para sempre. Mudanças de mercado, de dados ou de código pedem nova avaliação."
 }

@@ -4,7 +4,7 @@
  "category": "tecnologia-quantitativa",
  "author": "Redação Anvitec",
  "date": "2027-01-01T04:48",
- "updated": "2027-01-01T04:48",
+ "updated": "2027-01-01T06:38",
  "draft": false,
  "featured": true,
  "headline": false,
@@ -13,5 +13,5 @@
  "seo_title": "O papel da análise quantitativa nos mercados modernos",
  "seo_description": "Como modelos matemáticos ajudam a medir risco, comparar alternativas e disciplinar decisões",
  "refs": "- [Markowitz, H. Portfolio Selection. Journal of Finance, 1952](https://doi.org/10.1111/j.1540-6261.1952.tb01525.x)",
- "body": "Análise quantitativa é o uso de matemática, estatística e computação para estudar mercados. Ela transforma uma ideia vaga, como “este ativo parece arriscado”, em uma medida que pode ser verificada.\n\n## Uma base clássica\nEm 1952, Harry Markowitz formalizou a relação entre retorno esperado e variância de uma carteira. A lição central permanece: o risco de um conjunto depende também de como os ativos se movem em relação uns aos outros.\n\n## O que um modelo faz\nUm modelo simplifica a realidade. Pode estimar volatilidade, medir correlações, simular cenários ou aplicar regras de forma consistente. Não elimina a incerteza: as estimativas dependem da amostra e das premissas.\n\n## Perguntas úteis ao leitor\nDe onde vêm os dados? Quais custos foram considerados? O que acontece se as correlações mudarem durante uma crise? Um resultado sem essas respostas merece cautela."
+ "body": "Análise quantitativa é o uso de matemática, estatística e computação para estudar mercados. Ela transforma uma ideia vaga, como “este ativo parece arriscado”, em uma medida que pode ser verificada.\n\n## Uma base clássica\nEm 1952, Harry Markowitz formalizou a relação entre retorno esperado e variância de uma carteira. A lição central permanece: o risco de um conjunto depende também de como os ativos se movem em relação uns aos outros.\n\n## O que um modelo faz\nUm modelo simplifica a realidade. Pode estimar volatilidade, medir correlações, simular cenários ou aplicar regras de forma consistente. Não elimina a incerteza: as estimativas dependem da amostra e das premissas. Diversificar reduz riscos específicos, mas não elimina o risco de mercado. Em crises, correlações podem subir justamente quando a proteção é mais necessária. Custos e liquidez também mudam o resultado.\n\n## Perguntas úteis ao leitor\nDe onde vêm os dados? Quais custos foram considerados? O que acontece se as correlações mudarem durante uma crise? Um resultado sem essas respostas merece cautela."
 }
