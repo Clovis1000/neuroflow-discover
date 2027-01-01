@@ -1,0 +1,15 @@
+{
+ "title": "Como ler o risco sem prometer retorno",
+ "subtitle": "Volatilidade, liquidez, custos e horizonte antes de qualquer decisão",
+ "category": "mercados-financeiros",
+ "author": "Redação Anvitec",
+ "date": "2027-01-01T07:03",
+ "updated": "2027-01-01T07:03",
+ "draft": false,
+ "featured": false,
+ "headline": false,
+ "image": "/img/risco-sem-promessa.webp",
+ "alt": "Ilustração abstrata de uma série de dados sobre grade azul",
+ "refs": "- [Markowitz, H. Portfolio Selection. Journal of Finance, 1952](https://doi.org/10.1111/j.1540-6261.1952.tb01525.x)",
+ "body": "## Risco é mais que queda de preço\nEnvolve a incerteza sobre o resultado, a possibilidade de perda e a dificuldade de sair de uma posição.\n\n## Volatilidade\nMede o quanto os retornos variam. Dois ativos podem terminar o ano no mesmo ponto, um em trajetória estável e outro com fortes altas e baixas. A volatilidade ajuda a distinguir os dois, mas calculada sobre o passado não garante o futuro.\n\n## Liquidez e custos\nExemplo hipotético: uma pessoa compra um ativo a 100. O preço de referência sobe para 103, mas o melhor comprador paga 101 e as taxas somam 1,50. Na venda, o resultado é uma perda de 0,50.\n\n## Horizonte\nQuem pode precisar do dinheiro em breve tem menos tempo para esperar uma recuperação, que pode nem ocorrer.\n\n## Diversificação\nMarkowitz mostrou que o risco de uma carteira depende também de como os ativos se movem em conjunto. Diversificar reduz riscos específicos, mas não elimina o de mercado.\n\n## Antes de decidir\nQual é o prazo? É fácil vender? Quanto custa? Que perda seria suportável? Este texto é educativo e não é recomendação de investimento."
+}
