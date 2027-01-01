@@ -1,0 +1,14 @@
+{
+  "refs": "Teste interno NeuroFlow Discover.",
+  "draft": true,
+  "body": "Este é um artigo de teste criado pelo painel para validar rascunho, publicação e exclusão.",
+  "alt": "Ilustração de teste",
+  "author": "Redação Anvitec",
+  "featured": false,
+  "date": "2027-01-01T06:26",
+  "headline": false,
+  "subtitle": "Teste de rascunho, publicação e exclusão",
+  "title": "Artigo teste do painel",
+  "image": "/img/og.webp",
+  "category": "neuroflow"
+}
